@@ -1,0 +1,13 @@
+* HelixOS source code is hosted at Github.com
+* We committed the base AOSP 5.0 version, and on top of it the last HelixOS version, so you can easily diff for HelixOS changes 
+* Due to the size of HelixOS it was split into a number of repositories on GitHub,
+each repository corresponding to a main dir under HelixOS root dir, with one exception: prebuilts. This is a huge directory by itself, which had been splitted as well into repositories, named prebuilts-[subdir name]
+* Some of the files are too large to be stored as is on GitHub, due to GitHub limitation of up to 100Mb, so they were spitted as well into smaller chunks, and recombined after getting the source
+* You should not worry about these details, as we've built automatic scripts to hide these details.
+* To download full HelixOS source code, run the following commands from the directory where you want HelixOS source code:
+1. mkdir HelixOS
+1. cd HelixOS
+1. git init https://github.com/HelixOS/HelixOS.git
+1. git fetch origin
+1. ./HelixOS-Scripts/GitCloneHelixOS.sh
+1. ./HelixOS-Scripts/CombineLargeFiles.sh
