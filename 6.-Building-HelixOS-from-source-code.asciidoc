@@ -1,0 +1,39 @@
+# Prerequisites
+1.	A 64-bit environment.
+1.	At least 200GB free disk space.
+1.	If you are running Linux in a virtual machine, you need at least 16GB of RAM/swap
+1.	Ubuntu 12.04 (Precise)
+1.	OpenJDK 7, installation instructions are provided here: http://openjdk.java.net/install/
+1.	Install required packages:
+
+* sudo apt-get install git gnupg flex bison gperf build-essential \
+  zip curl libc6-dev libncurses5-dev:i386 x11proto-core-dev \
+  libx11-dev:i386 libreadline6-dev:i386 libgl1-mesa-glx:i386 \
+  libgl1-mesa-dev g++-multilib mingw32 tofrodos \
+  python-markdown libxml2-utils xsltproc zlib1g-dev:i386
+
+* sudo ln -s /usr/lib/i386-linux-gnu/mesa/libGL.so.1 /usr/lib/i386-linux-gnu/libGL.so
+
+# Buiding HelixOS
+NOTE: Building HelixOS is combined from 2 steps: 
+
+1. Building HelixOS kernel
+1. Building the rest of the OS
+
+## Building HelixOS kernel:
+Run the following commands from main HelixOS dir:
+
+1. export ARCH=arm64
+1. export CROSS_COMPILE=aarch64-linux-android-
+1. cd kernel/google/shamu-msm
+1. make msm_defconfig
+
+
+## Building the rest of HelixOS:
+Run the following commands from HelixOS main dir:
+
+1. . build/envsetup.sh
+1. lunch aosp_shamu-user	
+1. sudo make -j4
+
+You can replace 4 with the number of processor cores on your compilation station
