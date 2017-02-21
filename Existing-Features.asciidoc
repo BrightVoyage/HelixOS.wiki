@@ -1,0 +1,11 @@
+1. Eliminating the concept of super user from the OS
+1. Protecting data stored on the device, so that only the app that created the data would be able to access it. 
+1. Personal apps & data separated from business apps & data:
+* This feature was intended for the enterprise world where it is required to separate business apps and data from personal ones.
+* The business apps are marked with a blue indicator, personal apps with red indicator, and apps which are both with blue-red indicator. This is Launcher independent. You may install any launcher, and still get the same representation, which is done at the level of the OS.
+* Business apps are stored in different partition.
+* Currently the list of business apps is predefined, and can be changed only before the compilation of the ROM. It was intended to be configured from the back office system of an organization, to which the devices belong. In the personal use case this feature should be changed and allow the user to set it for himself.
+1. Access to data of a business app is granted only to the app to which the data belongs. No other user, be it root, system, etc can access the data of an app.
+1. Business data is encrypted using filesystem based encryption, on top of the block based encryption that comes with the default Android OS. Only the app itself has the key to decrypt the data. No other user or app on the system, be it root, system, etc can access the data.
+1. Share to. This feature allows to control the sharing capabilities of each data. The predefined policy allows Business apps to share data with business apps only, personal with personal only, and those which are both – with both.
+1. The infrastructure developed allows to define any policy. Currently it is limited to be defined before building the ROM, This capability should be delegated to end users at run time.
