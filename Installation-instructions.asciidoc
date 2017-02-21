@@ -1,0 +1,22 @@
+******IMPORTANT  - Before installing read this:******
+
+1. In the current version of HelixOS it is not possible to change which apps are business and which are private. Nor is it possible to change the share-to policy during runtime, and currently business apps are limited to share to business apps only, or those which are both private and business. It's preconfigured before ROM building, and should be changed in future versions.
+1. Data corruption bug: Once in a few month the app data might get corrupted. This would cause permanent data loss, and would require to wipe all data. This bug should be fixed in future version.
+
+
+******Installation instructions******
+
+1. Current production build: Nexus 6 only. Other devices are not supported.
+1. NOTE: ALL current data will be wiped after installation!!!
+1. Install android SDK
+1. Download images:  to the current directory – [DIR]
+1. Connect your Nexus 6 in fastboot mode to the pc.
+1. Run the following commands from command line / terminal:
+* cd [DIR]
+* fastboot flash boot boot.img
+* fastboot flash cache cache.img
+* fastboot flash recovery recovery.img
+* fastboot flash system system.img
+* fastboot flash userdata userdata.img
+* fastboot reboot
+1. HelixOS should load on the device! The first time is longer, and might take a couple of minutes.
