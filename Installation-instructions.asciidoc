@@ -9,7 +9,7 @@
 1. Current production build: Nexus 6 only. Other devices are not supported.
 1. NOTE: ALL current data will be wiped after installation!!!
 1. Install android SDK
-1. Download images:  to the current directory – [DIR]
+1. Download images: to the current directory – [DIR]
 1. Connect your Nexus 6 in fastboot mode to the pc.
 1. Run the following commands from command line / terminal:
 * cd [DIR]
