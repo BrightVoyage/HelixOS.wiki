@@ -1,5 +1,7 @@
 ******IMPORTANT  - Before installing read this:******
 
+1. THESE INSTRUCTIONS ARE ONLY FOR NEXUS 6 !!!
+1. If you install HelixOS on a different device you WILL BRICK it !!!
 1. In the current version of HelixOS it is not possible to change which apps are business and which are private. Nor is it possible to change the share-to policy during runtime, and currently business apps are limited to share to business apps only, or those which are both private and business. It's preconfigured before ROM building, and should be changed in future versions.
 1. Data corruption bug: Once in a few month the app data might get corrupted. This would cause permanent data loss, and would require to wipe all data. This bug should be fixed in future version.
 
@@ -9,7 +11,7 @@
 1. Current production build: Nexus 6 only. Other devices are not supported.
 1. NOTE: ALL current data will be wiped after installation!!!
 1. Install android SDK
-1. Download images:https://docs.google.com/uc?id=0B0xJhIDXXhDEWnREZVBGMTd5TWM&export=download[Google Drive Link] 
+1. Download images: https://docs.google.com/uc?id=0B0xJhIDXXhDEWnREZVBGMTd5TWM&export=download[Google Drive Link]
 1. Unzip the downloaded file to directory of your choice, we'll call it [DIR]
 1. Connect your Nexus 6 in fastboot mode to the pc.
 1. Run the following commands from command line / terminal:
