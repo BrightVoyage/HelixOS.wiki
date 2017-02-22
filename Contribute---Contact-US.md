@@ -1,7 +1,7 @@
 #Want to contribute?
-Help developing new features?
+Would like to help developing new features?
 
-Take responsibility of the project?
+Want to lead the project?
 
 Have other questions?
 
